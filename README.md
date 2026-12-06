@@ -12,7 +12,7 @@
 
 ## İndir
 
-🌱 **[Oyunun sitesi: serkantkn.github.io/PocketFarm](https://serkantkn.github.io/PocketFarm/)**
+🌱 **[Oyunun sitesi: serkantkn.github.io/projeler/pocketfarm](https://serkantkn.github.io/projeler/pocketfarm/)**
 
 En yeni sürüm [**Releases**](https://github.com/serkantkn/PocketFarm/releases) sayfasında.
 
@@ -58,4 +58,4 @@ Bu depo sürümleri ve geri bildirimi taşır; oyunun kaynak kodu ayrı ve gizli
 - **Cloud save** with Play Games, Google or Apple, across Android, iPhone, iPad and Mac. Optional; everything works without an account.
 - **Six languages:** Turkish, English, French, German, Spanish, Italian.
 
-Website: [serkantkn.github.io/PocketFarm](https://serkantkn.github.io/PocketFarm/). Download from [Releases](https://github.com/serkantkn/PocketFarm/releases): the APK for Android 9 and later, the DMG for Apple silicon Macs. No ads, analytics or tracking; if you sign in, your save, level, coins and device name are stored in Google Firebase under your account, and you can delete both from Settings. Please [report problems](https://github.com/serkantkn/PocketFarm/issues).
+Website: [serkantkn.github.io/projeler/pocketfarm](https://serkantkn.github.io/projeler/pocketfarm/). Download from [Releases](https://github.com/serkantkn/PocketFarm/releases): the APK for Android 9 and later, the DMG for Apple silicon Macs. No ads, analytics or tracking; if you sign in, your save, level, coins and device name are stored in Google Firebase under your account, and you can delete both from Settings. Please [report problems](https://github.com/serkantkn/PocketFarm/issues).
