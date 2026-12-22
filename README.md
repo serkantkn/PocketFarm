@@ -14,14 +14,13 @@
 
 🌱 **[Oyunun sitesi: serkantkn.github.io/projeler/pocketfarm](https://serkantkn.github.io/projeler/pocketfarm/)**
 
-En yeni sürüm [**Releases**](https://github.com/serkantkn/PocketFarm/releases) sayfasında.
-
-| Cihaz | Dosya | Gereken |
+| Cihaz | Nereden | Gereken |
 |---|---|---|
-| Android telefon ve tablet | `PocketFarm-<sürüm>.apk` | Android 9 veya üstü |
-| Mac | `PocketFarm-<sürüm>-mac.dmg` | Apple çipli Mac (M1 ve sonrası) |
+| iPhone ve iPad | [App Store](https://apps.apple.com/app/id6829665730) | iOS 17 veya üstü |
+| Mac | Mac App Store (aynı bağlantı) | Apple çipli Mac (M1 ve sonrası), macOS 12 veya üstü |
+| Android telefon ve tablet | Google Play kapalı betası: [beta sayfasından katıl](https://serkantkn.github.io/projeler/pocketfarm/beta.html) | Android 9 veya üstü |
 
-iPhone ve iPad sürümü hazır ama App Store / TestFlight'a çıkana kadar buradan dağıtılamıyor.
+2.0.0 ile birlikte GitHub'dan APK ve DMG dağıtımı sona erdi. [Releases](https://github.com/serkantkn/PocketFarm/releases) sayfasında artık yalnızca sürüm duyuruları var.
 
 ## Oyunda neler var
 
@@ -58,4 +57,4 @@ Bu depo sürümleri ve geri bildirimi taşır; oyunun kaynak kodu ayrı ve gizli
 - **Cloud save** with Play Games, Google or Apple, across Android, iPhone, iPad and Mac. Optional; everything works without an account.
 - **Six languages:** Turkish, English, French, German, Spanish, Italian.
 
-Website: [serkantkn.github.io/projeler/pocketfarm](https://serkantkn.github.io/projeler/pocketfarm/). Download from [Releases](https://github.com/serkantkn/PocketFarm/releases): the APK for Android 9 and later, the DMG for Apple silicon Macs. No ads, analytics or tracking; if you sign in, your save, level, coins and device name are stored in Google Firebase under your account, and you can delete both from Settings. Please [report problems](https://github.com/serkantkn/PocketFarm/issues).
+Website: [serkantkn.github.io/projeler/pocketfarm](https://serkantkn.github.io/projeler/pocketfarm/). Get it on the [App Store](https://apps.apple.com/app/id6829665730) (iPhone, iPad and Mac); on Android it is in the Google Play closed beta, which you can join from the [beta page](https://serkantkn.github.io/projeler/pocketfarm/beta.html). APK and DMG downloads from GitHub ended with 2.0.0. No ads, analytics or tracking; if you sign in, your save, level, coins and device name are stored in Google Firebase under your account, and you can delete both from Settings. Please [report problems](https://github.com/serkantkn/PocketFarm/issues).
